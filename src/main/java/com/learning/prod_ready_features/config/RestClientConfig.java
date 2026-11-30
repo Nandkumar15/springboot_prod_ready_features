@@ -25,10 +25,10 @@ public class RestClientConfig {
                 .baseUrl(BASE_URL)
                 //defaultHeader() is used to add headers
                 .defaultHeader(CONTENT_TYPE,APPLICATION_JSON_VALUE)
-                .defaultStatusHandler(HttpStatusCode::is5xxServerError,(request, response) ->{
-                    System.out.println(new String(response.getBody().readAllBytes()));
-                    throw new RuntimeException("Server error occured");
-                })
+//                .defaultStatusHandler(HttpStatusCode::is5xxServerError,(request, response) ->{
+//                    System.out.println(new String(response.getBody().readAllBytes()));
+//                    throw new RuntimeException("Server error occured");
+//                })
                 .build();
     }
 }

@@ -29,7 +29,7 @@ class ProdReadyFeaturesApplicationTests {
     @Test
     @Order(2)
     void getEmployeeById(){
-        EmployeeDTO employeeDTO=employeeClient.getEmployeeById(1L);
+        EmployeeDTO employeeDTO=employeeClient.getEmployeeById(7L);
         System.out.println(employeeDTO);
     }
 
@@ -41,7 +41,7 @@ class ProdReadyFeaturesApplicationTests {
                 .lastName("Gupta")
                 .email("sneha.gupta@example.com")
                 .phoneNumber("9876543213")
-                .age(2)
+                .age(20)
                 .role("USER")
                 .designation("DEVELOPER")
                 .salary(55000.0)
